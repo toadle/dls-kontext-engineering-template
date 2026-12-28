@@ -50,6 +50,10 @@ Danach läuft jede Story gleich ab, auch die Setup-Stories:
 
 > Richte ein Tool ein, das toten Code findet, auch Code nur für Tests. Lass es bei jeder Story laufen, neben Tests und Linter.
 
+Ebenfalls später, aber unabhängig von den Stories:
+
+> Richte einen wöchentlichen CI-Job ein, der unsere Pakete auf bekannte Sicherheitslücken prüft und mich benachrichtigt. Er soll keine Pull Requests blockieren.
+
 ## Regeln
 
 - Keine echten Kundendaten, keine Passwörter oder Secrets im Repository.

@@ -48,6 +48,14 @@ Bevor du „fertig“ sagst, prüfst du dich selbst. Alle Prüfungen laufen übe
 - Was durch deine Änderung überflüssig wird, entfernst du samt seinen Tests. Ältere Funde nennst du nur im PR und löschst sie nicht nebenbei.
 - Fragt der Mensch nach deinem Loop, sag ehrlich, was du geprüft hast und was nicht.
 
+### Sicherheitslücken in Paketen
+
+Diese Prüfung gehört nicht in `verify`. Sie zeigt, was sich außerhalb des Projekts geändert hat, und würde sonst die aktuelle Story aufhalten.
+
+- Richte sie auf Wunsch als eigenen CI-Job ein, der nach Zeitplan läuft, z. B. einmal pro Woche, den Menschen benachrichtigt und keine Pull Requests blockiert.
+- Aus jedem Fund wird eine eigene Story. Aktualisiere Pakete nie nebenbei in einer anderen Story.
+- Trifft eine kritische Lücke die App wirklich, sag es sofort und schlage vor, sie vorzuziehen.
+
 ## Review
 
 Wenn du einen Pull Request reviewen sollst: Lies die verlinkte Story, ihre Akzeptanzkriterien, den Diff und das CI-Ergebnis. Prüfe, ob die Umsetzung die Story erfüllt und nichts außerhalb ihres Umfangs ändert. Schreib deine Anmerkungen als Kommentare in den PR (`gh pr review --comment`). Ändere selbst keinen Code.
