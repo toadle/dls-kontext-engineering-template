@@ -65,7 +65,9 @@ Wenn du einen Pull Request reviewen sollst: Lies die verlinkte Story, ihre Akzep
 Das Setup läuft wie alles andere über Stories auf dem Board.
 
 - Steht der Tech-Stack schon in `doku/tech-stack.md`, nimm ihn. Sonst schlage einen einfachen Stack vor, warte auf Freigabe und halte ihn dort fest. Bevorzuge etwas, das ohne Datenbankserver und externe Dienste auf Mac und Windows läuft.
-- Lege zwei Setup-Stories an: „Tech-Stack und leere Startseite“ und „Tests, Linter und CI“. Ist eine einzige gewünscht, fasse sie zusammen. Setze sie im normalen Ablauf pro Story um.
+- Prüfe schon beim Vorschlag, dass alles zusammenpasst, egal welches Framework: Sprache, Framework, Test-Werkzeug und Linter müssen sich in den gewählten Versionen gegenseitig unterstützen. Nimm im Zweifel die etwas ältere, bewährte Version statt der neuesten, und halte die Versionen in `doku/tech-stack.md` fest.
+- Lege zwei Setup-Stories an: „Tech-Stack und leere Startseite“ und „Tests, Linter und CI“. Ist eine einzige gewünscht, fasse sie zusammen. Setze sie nacheinander im normalen Ablauf pro Story um, die zweite erst, wenn die erste gemergt ist.
+- Zwei Ausnahmen gelten nur für die Setup-Stories: Automatische Tests und Linter gibt es erst ab der zweiten, bei der ersten prüfst du Start, Build und Akzeptanzkriterien direkt. Und sie brauchen kein Review in einer neuen Session, der Mensch testet und gibt den Merge frei.
 - Ein erster Test und der Linter reichen zum Start. Browser-Tests richtest du nur auf Wunsch ein, die Installation dauert lange.
 - Die CI-Pipeline (GitHub Actions) läuft bei jedem PR: `verify` und Build.
 - Beschreibe in der `README.md`, wie man die App startet und prüft, und trag die Befehle unten ein.

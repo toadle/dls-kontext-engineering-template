@@ -38,7 +38,9 @@ Zuerst das Fundament:
 
 > Schlag mir einen einfachen Tech-Stack vor und lege dafür und für Tests, Linter und CI je eine Setup-Story an.
 
-Danach läuft jede Story gleich ab, auch die Setup-Stories:
+Der Agent legt zwei Setup-Stories an. Lass sie nacheinander umsetzen und merge die erste, bevor die zweite beginnt. Ein Review (Schritt 4) brauchen sie nicht.
+
+Jede Story läuft gleich ab:
 
 1. **Story:** Plan anfordern: „Schau dir Story #X an und plane die Umsetzung.“
 2. **Plan:** lesen, kommentieren oder freigeben.
